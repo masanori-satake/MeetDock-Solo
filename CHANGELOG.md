@@ -2,6 +2,16 @@
 
 "MeetDock-Solo" 拡張機能のすべての注目すべき変更はこのファイルに記録されます。
 
+## [1.18.9] - 2026-12-08
+
+### English
+
+- Title-bar buttons reordered to the series policy (least-used on the left, most-used on the right): guide toggle, add from .ics, refresh, add from clipboard.
+
+### 日本語
+
+- タイトルバーボタンをシリーズ方針（左端が最少使用、右ほど頻繁）に合わせて並び替えました。ガイド切替、.icsから追加、更新、クリップボードから追加の順です。
+
 ## [1.18.8] - 2026-12-08
 
 ### English
