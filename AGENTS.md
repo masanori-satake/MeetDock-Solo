@@ -28,7 +28,7 @@ npm run update-version <new_version>
 このコマンドは `package.json`, `package-lock.json`, `README.md`, `CHANGELOG.md` のバージョン表記を連動して更新します。
 
 ### 3. CHANGELOG.md の記述
-`npm run update-version` 実行後、`CHANGELOG.md` に自動生成された新しいリリース項目の下に、行った変更内容の概要を**日本語**でわかりやすく記述・更新してください。
+`npm run update-version` 実行後、`CHANGELOG.md` の新しいリリース項目に、行った変更内容の概要を記述・更新してください。CHANGELOG の新規エントリはシリーズ標準形（題名 `# Changelog`、各版の項目は `### English` → `### 日本語` の順）で書いてください。過去エントリは書き換えません。
 
 ### 4. バージョンチェックの検証
 提出前に、以下のコマンドでバージョン不整合および更新忘れがないか確認してください。

@@ -1,6 +1,34 @@
-# 変更履歴 (Change Log)
+# Changelog
 
 "MeetDock-Solo" 拡張機能のすべての注目すべき変更はこのファイルに記録されます。
+
+## [1.18.8] - 2026-12-08
+
+### English
+
+- Series-consistency cleanup (no behaviour change): the minimum VS Code
+  version (`engines.vscode`) is now `^1.90.0`, matching the rest of the
+  Solo/Duo/Jam series — the code uses no API newer than that. Workspace
+  Trust support is now declared explicitly
+  (`capabilities.untrustedWorkspaces.supported: true`): MeetDock only
+  manages meeting information you register yourself and opens meeting
+  URLs on your action, without reading workspace files or executing
+  code. The extension icon was resized from 1024px to 512px (same
+  design), and this changelog now uses the series-standard
+  `### English` / `### 日本語` entry format.
+
+### 日本語
+
+- シリーズ不統一の是正（挙動の変更なし）：対応する VS Code の最小
+  バージョン（`engines.vscode`）を、シリーズ他本と同じ `^1.90.0` に
+  しました（それより新しい API は使っていません）。あわせて
+  Workspace Trust 対応を明示しました
+  （`capabilities.untrustedWorkspaces.supported: true`）。MeetDock は
+  ご自身で登録した会議情報を管理し、操作に応じて会議URLを開くだけで、
+  ワークスペースのファイル読み取りもコード実行もしないためです。
+  拡張機能アイコンはデザインそのままで 1024px から 512px に
+  リサイズし、本 CHANGELOG の新規エントリ形式もシリーズ標準の
+  `### English` → `### 日本語` に揃えました。
 
 ## [1.18.7] - 2026-11-22
 
