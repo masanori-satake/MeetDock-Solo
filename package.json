@@ -2,7 +2,7 @@
   "name": "meetdock-solo",
   "displayName": "MeetDock-Solo",
   "publisher": "masanori-satake",
-  "version": "1.18.8",
+  "version": "1.18.9",
   "description": "%meetdock.description%",
   "author": {
     "name": "Masanori Satake"
@@ -138,7 +138,7 @@
         {
           "command": "meetdock-solo.addFromClipboard",
           "when": "view == meetdock-view",
-          "group": "navigation@1"
+          "group": "navigation@4"
         },
         {
           "command": "meetdock-solo.addFromFile",
@@ -153,7 +153,7 @@
         {
           "command": "meetdock-solo.toggleGuide",
           "when": "view == meetdock-view",
-          "group": "navigation@4"
+          "group": "navigation@1"
         }
       ],
       "view/item/context": [
