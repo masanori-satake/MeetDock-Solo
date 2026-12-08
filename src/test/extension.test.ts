@@ -271,7 +271,7 @@ suite('Extension & openChat Command Test Suite', () => {
     assert.ok(jaContent.includes('一部の .ics ファイル'), 'Japanese welcome view should limit the recurrence warning to some .ics files');
     assert.ok(jaContent.includes('繰り返しルール (RRULE) が含まれていない場合があります'), 'Japanese welcome view should describe the optional lack of a recurrence rule');
     assert.ok(jaContent.includes('会議の登録後に設定を変更してください'), 'Japanese welcome view should state post-registration recurrence configuration');
-    assert.ok(jaContent.includes('$(warning)') && jaContent.includes('(command:meetdock-solo.addFromClipboard)') && jaContent.includes('(command:meetdock-solo.addFromFile)'), 'Japanese welcome view should retain the warning icon and command links');
+    assert.ok(jaContent.includes('$(warning)') && jaContent.includes('(command:meetdock.addFromClipboard)') && jaContent.includes('(command:meetdock.addFromFile)'), 'Japanese welcome view should retain the warning icon and command links');
     assert.ok(jaContent.includes('ドラッグ＆ドロップ'), 'Japanese welcome view should contain drag-and-drop instructions');
     assert.ok(!jaContent.includes('###') && !jaContent.includes('**') && !jaContent.includes('>'), 'Japanese welcome view should avoid unsupported Markdown syntax (###, **, >)');
     assert.ok(!jaContent.split('\n').map((l: string) => l.trim()).some((l: string) => l.startsWith('-')), 'Japanese welcome view should not contain list items starting with -');
@@ -286,7 +286,7 @@ suite('Extension & openChat Command Test Suite', () => {
     assert.ok(enContent.includes('Some .ics files'), 'English welcome view should limit the recurrence warning to some .ics files');
     assert.ok(enContent.includes('may contain only an individual occurrence (RECURRENCE-ID) and no recurrence rule (RRULE)'), 'English welcome view should describe the optional lack of a recurrence rule');
     assert.ok(enContent.includes('configure recurrence after registering'), 'English welcome view should state post-registration recurrence configuration');
-    assert.ok(enContent.includes('$(warning)') && enContent.includes('(command:meetdock-solo.addFromClipboard)') && enContent.includes('(command:meetdock-solo.addFromFile)'), 'English welcome view should retain the warning icon and command links');
+    assert.ok(enContent.includes('$(warning)') && enContent.includes('(command:meetdock.addFromClipboard)') && enContent.includes('(command:meetdock.addFromFile)'), 'English welcome view should retain the warning icon and command links');
     assert.ok(enContent.toLowerCase().includes('drag'), 'English welcome view should contain drag-and-drop instructions');
     assert.ok(!enContent.includes('###') && !enContent.includes('**') && !enContent.includes('>'), 'English welcome view should avoid unsupported Markdown syntax (###, **, >)');
     assert.ok(!enContent.split('\n').map((l: string) => l.trim()).some((l: string) => l.startsWith('-')), 'English welcome view should not contain list items starting with -');

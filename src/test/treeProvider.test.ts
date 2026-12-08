@@ -173,7 +173,7 @@ suite('TreeProvider Test Suite', () => {
 
     assert.ok(recItem, 'Recurrence detail item should exist with contextValue recurrenceDetailItem');
     assert.ok(recItem.command, 'Recurrence detail item should have a command');
-    assert.strictEqual(recItem.command.command, 'meetdock-solo.editRecurrence');
+    assert.strictEqual(recItem.command.command, 'meetdock.editRecurrence');
     assert.deepStrictEqual(recItem.command.arguments, [meeting]);
     provider.dispose();
   });

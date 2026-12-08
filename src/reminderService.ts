@@ -26,7 +26,7 @@ export class ReminderService {
   ) {
     this.meetingManager = meetingManager;
     this.statusBarItem = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 100);
-    this.statusBarItem.command = 'meetdock-solo.selectMeeting';
+    this.statusBarItem.command = 'meetdock.selectMeeting';
     this.statusBarItem.show();
 
     this.meetingManager.onDidChangeMeetings(() => {

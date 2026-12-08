@@ -55,7 +55,7 @@ graph TD
     end
 
     subgraph StorageLayer ["Storage Layer"]
-        GlobalState[("VS Code globalState<br/>meetdock-solo.meetings")]
+        GlobalState[("VS Code globalState<br/>meetdock.meetings")]
     end
 
     User -->|"Drag & Drop (.ics / テキスト)"| Sidebar
