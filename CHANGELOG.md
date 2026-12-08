@@ -2,6 +2,16 @@
 
 "MeetDock-Solo" 拡張機能のすべての注目すべき変更はこのファイルに記録されます。
 
+## [1.19.0] - 2026-12-08
+
+### English
+
+- Breaking change: command and setting IDs now use the series-standard prefix `meetdock.` (was `meetdock-solo.`). Existing settings under the old prefix are not carried over; please set them again. Keybindings that referenced the old command IDs also need updating.
+
+### 日本語
+
+- 破壊的変更です。コマンドと設定のIDの接頭辞をシリーズ標準の `meetdock.` に統一しました（従来は `meetdock-solo.`）。旧接頭辞の設定は引き継がれないため、再設定をお願いします。旧コマンドIDを参照するキーバインドも更新が必要です。
+
 ## [1.18.9] - 2026-12-08
 
 ### English

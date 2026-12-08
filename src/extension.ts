@@ -37,23 +37,23 @@ export function activate(context: vscode.ExtensionContext) {
   reminderService.start();
 
   // Register Commands
-  const addClipboardDisposable = vscode.commands.registerCommand('meetdock-solo.addFromClipboard', async () => {
+  const addClipboardDisposable = vscode.commands.registerCommand('meetdock.addFromClipboard', async () => {
     await addFromClipboardCommand(meetingManager);
   });
 
-  const addFileDisposable = vscode.commands.registerCommand('meetdock-solo.addFromFile', async () => {
+  const addFileDisposable = vscode.commands.registerCommand('meetdock.addFromFile', async () => {
     await addFromFileCommand(meetingManager);
   });
 
-  const openMeetingDisposable = vscode.commands.registerCommand('meetdock-solo.openMeeting', async (item?: MeetingTreeItem) => {
+  const openMeetingDisposable = vscode.commands.registerCommand('meetdock.openMeeting', async (item?: MeetingTreeItem) => {
     if (item && item.meeting) {
       await openTeamsMeetingUrl(item.meeting.url);
       return;
     }
-    await vscode.commands.executeCommand('meetdock-solo.selectMeeting');
+    await vscode.commands.executeCommand('meetdock.selectMeeting');
   });
 
-  const openChatDisposable = vscode.commands.registerCommand('meetdock-solo.openChat', async (item?: MeetingTreeItem) => {
+  const openChatDisposable = vscode.commands.registerCommand('meetdock.openChat', async (item?: MeetingTreeItem) => {
     if (item && item.meeting) {
       await openTeamsChatUrl(item.meeting.url);
       return;
@@ -102,23 +102,23 @@ export function activate(context: vscode.ExtensionContext) {
     }
   });
 
-  const deleteMeetingDisposable = vscode.commands.registerCommand('meetdock-solo.deleteMeeting', async (item?: any) => {
+  const deleteMeetingDisposable = vscode.commands.registerCommand('meetdock.deleteMeeting', async (item?: any) => {
     await deleteMeetingCommand(meetingManager, item);
   });
 
-  const editRecurrenceDisposable = vscode.commands.registerCommand('meetdock-solo.editRecurrence', async (item?: any) => {
+  const editRecurrenceDisposable = vscode.commands.registerCommand('meetdock.editRecurrence', async (item?: any) => {
     await editRecurrenceCommand(meetingManager, item);
   });
 
-  const refreshViewDisposable = vscode.commands.registerCommand('meetdock-solo.refreshView', () => {
+  const refreshViewDisposable = vscode.commands.registerCommand('meetdock.refreshView', () => {
     treeDataProvider.refresh();
   });
 
-  const toggleGuideDisposable = vscode.commands.registerCommand('meetdock-solo.toggleGuide', async () => {
+  const toggleGuideDisposable = vscode.commands.registerCommand('meetdock.toggleGuide', async () => {
     await vscode.commands.executeCommand('meetdock-guide-view.focus');
   });
 
-  const selectMeetingDisposable = vscode.commands.registerCommand('meetdock-solo.selectMeeting', async () => {
+  const selectMeetingDisposable = vscode.commands.registerCommand('meetdock.selectMeeting', async () => {
     const sortedMeetings = meetingManager.getSortedMeetings();
     if (sortedMeetings.length === 0) {
       const choice = await vscode.window.showInformationMessage(

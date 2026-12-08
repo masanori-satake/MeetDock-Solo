@@ -246,7 +246,7 @@ export class MeetingTreeDataProvider implements vscode.TreeDataProvider<vscode.T
         t.recurrenceLabel(m),
         recIcon,
         {
-          command: 'meetdock-solo.editRecurrence',
+          command: 'meetdock.editRecurrence',
           title: t.editRecurrenceCommandTitle(),
           arguments: [m]
         },

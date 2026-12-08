@@ -2,7 +2,7 @@
   "name": "meetdock-solo",
   "displayName": "MeetDock-Solo",
   "publisher": "masanori-satake",
-  "version": "1.18.9",
+  "version": "1.19.0",
   "description": "%meetdock.description%",
   "author": {
     "name": "Masanori Satake"
@@ -73,54 +73,54 @@
     ],
     "commands": [
       {
-        "command": "meetdock-solo.addFromClipboard",
+        "command": "meetdock.addFromClipboard",
         "title": "%meetdock.command.addFromClipboard.title%",
         "category": "%meetdock.category%",
         "icon": "$(add)"
       },
       {
-        "command": "meetdock-solo.addFromFile",
+        "command": "meetdock.addFromFile",
         "title": "%meetdock.command.addFromFile.title%",
         "category": "%meetdock.category%",
         "icon": "$(file-add)"
       },
       {
-        "command": "meetdock-solo.openMeeting",
+        "command": "meetdock.openMeeting",
         "title": "%meetdock.command.openMeeting.title%",
         "category": "%meetdock.category%",
         "icon": "$(link-external)"
       },
       {
-        "command": "meetdock-solo.openChat",
+        "command": "meetdock.openChat",
         "title": "%meetdock.command.openChat.title%",
         "category": "%meetdock.category%",
         "icon": "$(comment-discussion)"
       },
       {
-        "command": "meetdock-solo.deleteMeeting",
+        "command": "meetdock.deleteMeeting",
         "title": "%meetdock.command.deleteMeeting.title%",
         "category": "%meetdock.category%",
         "icon": "$(trash)"
       },
       {
-        "command": "meetdock-solo.editRecurrence",
+        "command": "meetdock.editRecurrence",
         "title": "%meetdock.command.editRecurrence.title%",
         "category": "%meetdock.category%",
         "icon": "$(edit)"
       },
       {
-        "command": "meetdock-solo.refreshView",
+        "command": "meetdock.refreshView",
         "title": "%meetdock.command.refreshView.title%",
         "category": "%meetdock.category%",
         "icon": "$(refresh)"
       },
       {
-        "command": "meetdock-solo.selectMeeting",
+        "command": "meetdock.selectMeeting",
         "title": "%meetdock.command.selectMeeting.title%",
         "category": "%meetdock.category%"
       },
       {
-        "command": "meetdock-solo.toggleGuide",
+        "command": "meetdock.toggleGuide",
         "title": "%meetdock.command.toggleGuide.title%",
         "category": "%meetdock.category%",
         "icon": "$(question)"
@@ -128,7 +128,7 @@
     ],
     "keybindings": [
       {
-        "command": "meetdock-solo.addFromClipboard",
+        "command": "meetdock.addFromClipboard",
         "key": "alt+m",
         "mac": "option+m"
       }
@@ -136,44 +136,44 @@
     "menus": {
       "view/title": [
         {
-          "command": "meetdock-solo.addFromClipboard",
+          "command": "meetdock.addFromClipboard",
           "when": "view == meetdock-view",
           "group": "navigation@4"
         },
         {
-          "command": "meetdock-solo.addFromFile",
+          "command": "meetdock.addFromFile",
           "when": "view == meetdock-view",
           "group": "navigation@2"
         },
         {
-          "command": "meetdock-solo.refreshView",
+          "command": "meetdock.refreshView",
           "when": "view == meetdock-view",
           "group": "navigation@3"
         },
         {
-          "command": "meetdock-solo.toggleGuide",
+          "command": "meetdock.toggleGuide",
           "when": "view == meetdock-view",
           "group": "navigation@1"
         }
       ],
       "view/item/context": [
         {
-          "command": "meetdock-solo.openMeeting",
+          "command": "meetdock.openMeeting",
           "when": "view == meetdock-view && viewItem =~ /meetingItem/",
           "group": "inline@1"
         },
         {
-          "command": "meetdock-solo.openChat",
+          "command": "meetdock.openChat",
           "when": "view == meetdock-view && viewItem == meetingItemWithChat",
           "group": "inline@2"
         },
         {
-          "command": "meetdock-solo.deleteMeeting",
+          "command": "meetdock.deleteMeeting",
           "when": "view == meetdock-view && viewItem =~ /meetingItem/",
           "group": "inline@3"
         },
         {
-          "command": "meetdock-solo.editRecurrence",
+          "command": "meetdock.editRecurrence",
           "when": "view == meetdock-view && (viewItem =~ /meetingItem/ || viewItem == recurrenceDetailItem)",
           "group": "inline@4"
         }

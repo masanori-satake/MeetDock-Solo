@@ -3,7 +3,7 @@ import { Meeting, RecurrenceByDay } from './types';
 import { addZonedDays, createDateInTimeZone, getDaysInMonth, getZonedDateParts, normalizeTimeZone, ZonedDateParts } from './dateTime';
 import { isValidTeamsUrl } from './urlValidator';
 
-const STORAGE_KEY = 'meetdock-solo.meetings';
+const STORAGE_KEY = 'meetdock.meetings';
 // Fallback duration when a meeting has no explicit endTime
 const MEETING_DURATION_MS = 30 * 60 * 1000;
 // Upper bound for the forward day-by-day scan in getNextOccurrence (used

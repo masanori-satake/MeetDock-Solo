@@ -1,7 +1,7 @@
 # MeetDock-Solo
 
-[![Version](https://img.shields.io/badge/version-v1.18.9-blue.svg)](package.json)
-[![Visual Studio Marketplace](https://vsmarketplacebadges.dev/version/masanori-satake.meetdock-solo.svg?label=Marketplace&color=blue)](https://marketplace.visualstudio.com/items?itemName=masanori-satake.meetdock-solo)
+[![Version](https://img.shields.io/badge/version-v1.19.0-blue.svg)](package.json)
+[![Visual Studio Marketplace](https://vsmarketplacebadges.dev/version/masanori-satake.meetdock.svg?label=Marketplace&color=blue)](https://marketplace.visualstudio.com/items?itemName=masanori-satake.meetdock-solo)
 [![Open VSX](https://img.shields.io/open-vsx/v/masanori-satake/meetdock-solo?label=Open%20VSX)](https://open-vsx.org/extension/masanori-satake/meetdock-solo)
 [![GitHub release (latest by date)](https://img.shields.io/github/v/release/masanori-satake/MeetDock-Solo)](https://github.com/masanori-satake/MeetDock-Solo/releases)
 
@@ -114,7 +114,7 @@ For VSCodium, Gitpod, Eclipse Theia, or environments configured with Open VSX:
 #### Method 3: Install from VSIX Package File (Offline / Manual)
 
 1. Go to the [GitHub Releases](https://github.com/masanori-satake/MeetDock-Solo/releases) page.
-2. Download the `.vsix` file (e.g., `meetdock-solo-1.18.9.vsix`) under Assets.
+2. Download the `.vsix` file (e.g., `meetdock-solo-1.19.0.vsix`) under Assets.
 3. In VS Code Extensions view (`Ctrl+Shift+X`), click the **"..." (Views and More Actions)** icon at the top right, select **Install from VSIX...**, and choose the downloaded file.
 
 ---
@@ -152,15 +152,15 @@ For VSCodium, Gitpod, Eclipse Theia, or environments configured with Open VSX:
 
 | Command Name | Command ID | Keybinding | Description |
 | :--- | :--- | :--- | :--- |
-| **Add Meeting from Clipboard** | `meetdock-solo.addFromClipboard` | `Alt+M` (Win/Linux)<br>`Option+M` (macOS) | Parse Teams URL, subject, and time from clipboard text |
-| **Add Meeting from .ics File** | `meetdock-solo.addFromFile` | - | Open file picker to register meeting from a `.ics` file |
-| **Join Teams Meeting** | `meetdock-solo.openMeeting` | - | Open selected meeting URL in browser or Teams app |
-| **Open Chat** | `meetdock-solo.openChat` | - | Open Teams meeting chat thread in browser or Teams app |
-| **Delete Meeting** | `meetdock-solo.deleteMeeting` | - | Remove registered meeting |
-| **Edit Recurrence** | `meetdock-solo.editRecurrence` | - | Change recurrence pattern and settings of a meeting |
-| **Refresh View** | `meetdock-solo.refreshView` | - | Refresh sidebar meeting list |
-| **Select Meeting from List** | `meetdock-solo.selectMeeting` | - | Open Quick Pick to select and join a meeting |
-| **Toggle Guide View** | `meetdock-solo.toggleGuide` | - | Toggle visibility of the inline usage guide |
+| **Add Meeting from Clipboard** | `meetdock.addFromClipboard` | `Alt+M` (Win/Linux)<br>`Option+M` (macOS) | Parse Teams URL, subject, and time from clipboard text |
+| **Add Meeting from .ics File** | `meetdock.addFromFile` | - | Open file picker to register meeting from a `.ics` file |
+| **Join Teams Meeting** | `meetdock.openMeeting` | - | Open selected meeting URL in browser or Teams app |
+| **Open Chat** | `meetdock.openChat` | - | Open Teams meeting chat thread in browser or Teams app |
+| **Delete Meeting** | `meetdock.deleteMeeting` | - | Remove registered meeting |
+| **Edit Recurrence** | `meetdock.editRecurrence` | - | Change recurrence pattern and settings of a meeting |
+| **Refresh View** | `meetdock.refreshView` | - | Refresh sidebar meeting list |
+| **Select Meeting from List** | `meetdock.selectMeeting` | - | Open Quick Pick to select and join a meeting |
+| **Toggle Guide View** | `meetdock.toggleGuide` | - | Toggle visibility of the inline usage guide |
 
 ---
 
@@ -291,7 +291,7 @@ VSCodium や Gitpod、Eclipse Theia など Open VSX を利用する環境の場�
 
 ##### 手順 1: VSIX ファイルのダウンロード
 1. 本リポジトリの [GitHub Releases](https://github.com/masanori-satake/MeetDock-Solo/releases) ページにアクセスします。
-2. 最新リリースの **Assets** セクションから、`.vsix` ファイル（例: `meetdock-solo-1.18.9.vsix`）をダウンロードします。
+2. 最新リリースの **Assets** セクションから、`.vsix` ファイル（例: `meetdock-solo-1.19.0.vsix`）をダウンロードします。
 
 ##### 手順 2: VS Code へのインストール
 1. VS Code の拡張機能ビュー（`Ctrl+Shift+X` / `Cmd+Shift+X`）を開きます。
@@ -354,15 +354,15 @@ VSCodium や Gitpod、Eclipse Theia など Open VSX を利用する環境の場�
 
 | コマンド名 | コマンド ID | ショートカットキー | 説明 |
 | :--- | :--- | :--- | :--- |
-| **クリップボードから会議を追加** | `meetdock-solo.addFromClipboard` | `Alt+M` (Win/Linux)<br>`Option+M` (macOS) | クリップボードのテキストから Teams URL、件名、開始日時を解析して登録 |
-| **.ics ファイルから会議を追加** | `meetdock-solo.addFromFile` | - | ファイル選択ダイアログを開き、`.ics` ファイルから会議を登録 |
-| **Teamsに参加** | `meetdock-solo.openMeeting` | - | 選択された会議の URL をブラウザまたは Teams アプリで開く |
-| **チャットを開く** | `meetdock-solo.openChat` | - | 選択された会議のチャットスレッドをブラウザまたは Teams アプリで開く |
-| **会議を削除** | `meetdock-solo.deleteMeeting` | - | 登録済みの会議を削除する |
-| **繰り返し設定の変更** | `meetdock-solo.editRecurrence` | - | 登録済み会議の繰り返しパターン・詳細設定を変更する |
-| **更新** | `meetdock-solo.refreshView` | - | サイドバーの会議一覧表示を更新する |
-| **ミーティング一覧から選択** | `meetdock-solo.selectMeeting` | - | クイックピックで登録済み会議一覧を表示し、選択して参加する |
-| **ガイド表示の切替** | `meetdock-solo.toggleGuide` | - | サイドバー下部の使い方ガイドを表示・フォーカスする |
+| **クリップボードから会議を追加** | `meetdock.addFromClipboard` | `Alt+M` (Win/Linux)<br>`Option+M` (macOS) | クリップボードのテキストから Teams URL、件名、開始日時を解析して登録 |
+| **.ics ファイルから会議を追加** | `meetdock.addFromFile` | - | ファイル選択ダイアログを開き、`.ics` ファイルから会議を登録 |
+| **Teamsに参加** | `meetdock.openMeeting` | - | 選択された会議の URL をブラウザまたは Teams アプリで開く |
+| **チャットを開く** | `meetdock.openChat` | - | 選択された会議のチャットスレッドをブラウザまたは Teams アプリで開く |
+| **会議を削除** | `meetdock.deleteMeeting` | - | 登録済みの会議を削除する |
+| **繰り返し設定の変更** | `meetdock.editRecurrence` | - | 登録済み会議の繰り返しパターン・詳細設定を変更する |
+| **更新** | `meetdock.refreshView` | - | サイドバーの会議一覧表示を更新する |
+| **ミーティング一覧から選択** | `meetdock.selectMeeting` | - | クイックピックで登録済み会議一覧を表示し、選択して参加する |
+| **ガイド表示の切替** | `meetdock.toggleGuide` | - | サイドバー下部の使い方ガイドを表示・フォーカスする |
 
 ---
 
