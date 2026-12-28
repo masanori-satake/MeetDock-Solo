@@ -40,6 +40,7 @@ Visual Studio Marketplace と Open VSX Registry は独立したサービスで�
 
 #### 方法 B: CLI (`ovsx`) から作成
 ローカルの端末から Personal Access Token を使用して作成することも可能です：
+
 ```bash
 npx ovsx create-namespace masanori-satake -p <YOUR_OVSX_PAT>
 ```
