@@ -2,6 +2,16 @@
 
 "MeetDock-Solo" 拡張機能のすべての注目すべき変更はこのファイルに記録されます。
 
+## [1.19.1] - 2026-12-28
+
+### English
+
+- Added unit tests for `src/dateTime.ts` covering `normalizeTimeZone`, `getDaysInMonth`, `createDateInTimeZone` / `getZonedDateParts` round-trips (`Asia/Tokyo` and `UTC`), and `addZonedDays` (month rollover, year rollover, and negative days).
+
+### 日本語
+
+- `src/dateTime.ts` の単体テストを追加しました（`normalizeTimeZone`、`getDaysInMonth`、`createDateInTimeZone` / `getZonedDateParts` の往復（`Asia/Tokyo` と `UTC`）、`addZonedDays` の月またぎ・年またぎ・負の日数）。
+
 ## [1.19.0] - 2026-12-08
 
 ### English
