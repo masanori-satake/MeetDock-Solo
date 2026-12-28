@@ -23,6 +23,7 @@ pre-commit フックおよび CI にてバージョン更新チェックが実�
 ```bash
 npm run update-version <new_version>
 ```
+
 （例: `npm run update-version 1.5.2`）
 
 このコマンドは `package.json`, `package-lock.json`, `README.md`, `CHANGELOG.md` のバージョン表記を連動して更新します。
